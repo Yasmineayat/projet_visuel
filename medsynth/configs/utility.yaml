@@ -1,0 +1,13 @@
+flag: dermamnist
+size: 64
+max_train: 500
+clf_epochs: 1
+clf_batch_size: 64
+clf_lr: 0.001
+seeds: [0]
+extra_counts: [0, 100, 200]   # nb d'images synthetiques ajoutees a la classe rare
+tstr_per_class: 50            # nb d'images synthetiques par classe pour TSTR
+ckpts:
+  cvae: outputs/cvae/cvae.pt
+  cgan: outputs/cgan/cgan.pt
+out_dir: results

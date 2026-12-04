@@ -1,0 +1,13 @@
+flag: dermamnist
+size: 64
+max_train: 1500
+seed: 0
+epochs: 6
+batch_size: 32
+lr_g: 0.0003
+lr_d: 0.0003
+z_dim: 128
+base: 32
+rare_boost: 0.5
+sample_every: 2
+out_dir: outputs/cgan

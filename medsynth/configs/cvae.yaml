@@ -1,0 +1,12 @@
+flag: dermamnist
+size: 64
+max_train: 2000
+seed: 0
+epochs: 2
+batch_size: 128
+lr: 0.001
+z_dim: 128
+beta: 0.5
+rare_boost: 0.5
+sample_every: 1
+out_dir: outputs/cvae

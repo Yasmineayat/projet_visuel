@@ -1,0 +1,8 @@
+,,,acc,acc,bal_acc,bal_acc,f1_macro,f1_macro,rare_recall,rare_recall,rare_f1,rare_f1
+,,,mean,std,mean,std,mean,std,mean,std,mean,std
+experiment,generator,n_extra,,,,,,,,,,
+augment,cgan,100,0.55,,0.167,,0.101,,0.0,,0.0,
+augment,cvae,100,0.55,,0.167,,0.101,,0.0,,0.0,
+augment,none,0,0.55,,0.167,,0.101,,0.0,,0.0,
+tstr,cgan,56,0.0,,0.0,,0.0,,0.0,,0.0,
+tstr,cvae,56,0.0,,0.0,,0.0,,0.0,,0.0,
