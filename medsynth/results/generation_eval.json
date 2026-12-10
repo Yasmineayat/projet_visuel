@@ -1,25 +1,25 @@
 {
   "cvae": {
-    "nn_fake_median": 0.10244766622781754,
+    "nn_fake_median": 0.1020006388425827,
     "nn_test_median": 0.16576147079467773,
     "threshold": 0.10972796380519867,
-    "frac_below_threshold": 0.8299999833106995,
+    "frac_below_threshold": 0.828000009059906,
     "rare_class_memorization": {
-      "nn_fake_median": 0.11242351680994034,
-      "nn_test_median": 0.16395257413387299,
-      "threshold": 0.09134797006845474,
-      "frac_below_threshold": 0.009999999776482582
+      "nn_fake_median": 0.11190769821405411,
+      "nn_test_median": 0.16395266354084015,
+      "threshold": 0.09134805202484131,
+      "frac_below_threshold": 0.019999999552965164
     }
   },
   "cgan": {
-    "nn_fake_median": 0.20774628221988678,
+    "nn_fake_median": 0.2041458636522293,
     "nn_test_median": 0.16576147079467773,
     "threshold": 0.10972796380519867,
     "frac_below_threshold": 0.0,
     "rare_class_memorization": {
-      "nn_fake_median": 0.19267991185188293,
-      "nn_test_median": 0.16395257413387299,
-      "threshold": 0.09134797006845474,
+      "nn_fake_median": 0.18635918200016022,
+      "nn_test_median": 0.16395266354084015,
+      "threshold": 0.09134805202484131,
       "frac_below_threshold": 0.0
     }
   }
